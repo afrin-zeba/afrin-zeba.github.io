@@ -4,6 +4,8 @@ Hi! I'm Afrin, an AI engineer based in Bengaluru.
 
 This is my personal website: a home for what I've built, what I've written and what I do outside of work.
 
+🌐 **Visit it live: [afrin-zeba.github.io](https://afrin-zeba.github.io)**
+
 ## What's inside
 
 - **About:** who I am and the tools I work with
