@@ -1,0 +1,145 @@
+// ─────────────────────────────────────────────────────────────
+//  Edit this file to update the site. Every card is rendered from here.
+//  Placeholder text is marked TODO — replace before sharing.
+// ─────────────────────────────────────────────────────────────
+
+const SITE = {
+  name: "Afrin Zeba",
+  role: "AI Engineer",
+  resume: "assets/resume.pdf", // drop your PDF at this path
+  links: {
+    linkedin: "https://www.linkedin.com/in/afrin-zeba/",
+    github: "https://github.com/afrin-zeba",
+    substack: "https://substack.com/@afrinz",
+  },
+};
+
+// Projects: title, category, desc (2–3 lines), stack, link (GitHub)
+// TODO: swap each link for the project's own repo once it's public.
+const PROJECTS = [
+  {
+    title: "RAG-based Adaptive Interview Agent",
+    category: "RAG · Agents",
+    desc: "An interview coach that pulls role-specific questions from a knowledge base and adapts the difficulty to how well you answer.",
+    stack: ["Python", "RAG", "Vector DB", "LLM APIs"],
+    link: "https://github.com/afrin-zeba",
+  },
+  {
+    title: "Strava MCP Running Coach",
+    category: "Web App · Prototype",
+    desc: "Milemark, a mobile-friendly running-coach prototype: explore pace, elevation and heart rate on sample runs, add your goals and recovery, and preview a seven-day plan.",
+    stack: ["React 19", "TypeScript", "Vite", "Recharts", "Astryx", "Vitest"],
+    link: "https://github.com/afrin-zeba/strava-running-coach",
+  },
+  {
+    title: "LLM-based Movie Recommender",
+    category: "LLM · RecSys",
+    desc: "Recommends movies from a plain-language description of your mood and taste, instead of star ratings.",
+    stack: ["Python", "LLMs", "Embeddings"],
+    link: "https://github.com/afrin-zeba/watchbud",
+  },
+  {
+    title: "Exploring Voice AI",
+    category: "Voice · Experiments",
+    desc: "Hands-on experiments with speech-to-text, text-to-speech and real-time voice agents.",
+    stack: ["Python", "Speech-to-Text", "Text-to-Speech"],
+    link: "https://github.com/afrin-zeba",
+  },
+  {
+    title: "AI Skills & Experiments",
+    category: "Claude · Tooling",
+    desc: "Custom Claude Code skills for interview prep, prompt improvement, multi-agent stock analysis and making repos ready for AI coding agents.",
+    stack: ["Claude Code", "Agent Skills", "Multi-Agent", "Python"],
+    link: "https://github.com/afrin-zeba/claude-skills",
+  },
+];
+
+// Articles: title, category, desc, tags, link (Substack post)
+// TODO: swap each link for the post's own URL once published.
+const ARTICLES = [
+  {
+    title: "A Beginner's Guide to LLM Fine-Tuning",
+    category: "Coming Soon",
+    desc: "A beginner's guide to fine-tuning is in the works. Check back soon.",
+    tags: ["Fine-Tuning", "Coming Soon"],
+  },
+  {
+    title: "A Case for Rebuilding Your Projects",
+    category: "Engineering",
+    desc: "Why rebuilding something you've already made is one of the fastest ways to learn.",
+    tags: ["Learning", "Engineering"],
+    link: "https://substack.com/@afrinz",
+  },
+  {
+    title: "ELI5, Everything AI",
+    category: "AI Basics",
+    desc: "AI concepts broken down so simply that anyone can follow along.",
+    tags: ["ELI5", "AI"],
+    link: "https://github.com/afrin-zeba/AI-decoded",
+    linkLabel: "Read on GitHub",
+  },
+  {
+    title: "Exploring Voice AI",
+    category: "Coming Soon",
+    desc: "A deep dive into voice AI is in the works. Check back soon.",
+    tags: ["Voice AI", "Coming Soon"],
+  },
+];
+
+// Side quests: title, category, desc, tags, link (optional)
+const SIDE_QUESTS = [
+  {
+    title: "GripTape",
+    category: "Volunteering\n2025-present",
+    quote: "Building agency, one choice at a time.",
+    blurb: "Volunteering with GripTape India, supporting youngsters as they learn by chasing what they're curious about.",
+    role: "Champion · 2025-present",
+    // desc can be a string, or [heading, text] pairs shown as columns on the back
+    desc: [
+      ["The program", "GripTape India helps children take charge of their learning by giving them 10 weeks to explore an interest and build a project of their choice. Each child is supported by a Champion - an adult who listens, asks questions, and helps them think through decisions without taking over."],
+      ["My role", "In a world where children are often told what to do, this approach starts by trusting their ideas and ability to choose. As a Champion, I help them navigate challenges while ensuring the agency of decision making stays with them."],
+    ],
+    tags: [],
+    link: "https://griptapeindia.org/",
+  },
+  {
+    title: "Women in Tech",
+    category: "Community\n2023-2026",
+    quote: "From shaping communications to co-leading the community.",
+    blurb: "Led communications, then co-led, Ellucian's Women in Tech employee resource group.",
+    role: "Communications Lead → Co-Lead · 2023-2026",
+    desc: [
+      ["The group", "Women in Tech at Ellucian is an employee resource group that gives women and allies a space to learn, connect, and grow into leadership, open to over 1,000 employees."],
+      ["My role", "As Communications Lead, I kept coming back to one question: how could we make this a community people felt part of? I brought a design-driven approach to the group’s engagement strategy, listening to different member interests and creating ways for people to find their place within the community."],
+      ["The impact", "Through this approach, I helped organize events, from Hour of Code and AI Learning Bytes to Women in Leadership cohorts. Between 2023 and 2026, this boosted our membership by 100 members. In 2026, I became Co-Lead, taking on a broader responsibility in shaping the ERG's strategy."],
+    ],
+    tags: [],
+    link: "",
+  },
+  {
+    title: "Make a Difference",
+    category: "Volunteering\n2022-2025",
+    quote: "Mentoring beyond the classroom.",
+    blurb: "Volunteering with Make A Difference, helping students prepare for life beyond school.",
+    role: "Transition Readiness Volunteer · 2022-2025",
+    desc: [
+      ["The program", "Make A Difference (MAD) supports children in need of care and protection with education, mentoring, and consistent support to build an independent future."],
+      ["My role", "As a Transition Readiness Volunteer, I helped students explore career paths and prepare for life beyond school. Over the course of a year, we worked together to understand each student's personality, interests and strengths. It wasn't easy: behind it were concrete career-planning methods and confidence-building work, through structured activities and exercises. Together we evaluated the paths open to them, and taught them how to pursue those choices independently."],
+    ],
+    tags: [],
+    link: "https://www.makeadiff.in/",
+  },
+  {
+    title: "TEDx",
+    category: "Events\n2019-2020",
+    quote: "Curating ideas, gathering people.",
+    blurb: "Curating speakers and leading marketing for a TEDx event in college.",
+    role: "Curator & Marketing Lead · 2019-2020",
+    desc: [
+      ["The event", "TEDx brings people together through independently organised local events. In college, I helped bring one to life as a Curator and Marketing Lead."],
+      ["My role", "I helped shape the speaker lineup through research and curation, then worked with speakers to sharpen their ideas into compelling scripts. I also led engagement across Facebook and Instagram, promoted ticket sales, and organised salon events across Bangalore to start conversations before the main event. On the day, I helped run the event and saw months of work come together. It gave me an appreciation for the work behind a shared experience and creating the space for people to connect."],
+    ],
+    tags: [],
+    link: "",
+  },
+];
