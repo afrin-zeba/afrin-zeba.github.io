@@ -19,10 +19,9 @@ const SITE = {
 const PROJECTS = [
   {
     title: "RAG-based Adaptive Interview Agent",
-    category: "RAG · Agents",
+    category: "Coming Soon",
     desc: "An interview coach that pulls role-specific questions from a knowledge base and adapts the difficulty to how well you answer.",
     stack: ["Python", "RAG", "Vector DB", "LLM APIs"],
-    link: "https://github.com/afrin-zeba",
   },
   {
     title: "Strava MCP Running Coach",
@@ -40,10 +39,9 @@ const PROJECTS = [
   },
   {
     title: "Exploring Voice AI",
-    category: "Voice · Experiments",
+    category: "Coming Soon",
     desc: "Hands-on experiments with speech-to-text, text-to-speech and real-time voice agents.",
     stack: ["Python", "Speech-to-Text", "Text-to-Speech"],
-    link: "https://github.com/afrin-zeba",
   },
   {
     title: "AI Skills & Experiments",
