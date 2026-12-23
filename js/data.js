@@ -14,37 +14,46 @@ const SITE = {
   },
 };
 
-// Projects: title, category, desc (2–3 lines), stack, link (GitHub)
+// Projects: title, group (dropdown it sits under), category ("Coming Soon" sorts last), desc (2–3 lines), stack, link (GitHub), img (screenshot: puts it in Featured)
 // TODO: swap each link for the project's own repo once it's public.
 const PROJECTS = [
   {
     title: "RAG-based Adaptive Interview Agent",
+    group: "Core AI",
     category: "Coming Soon",
     desc: "An interview coach that pulls role-specific questions from a knowledge base and adapts the difficulty to how well you answer.",
     stack: ["Python", "RAG", "Vector DB", "LLM APIs"],
   },
   {
     title: "Strava MCP Running Coach",
+    group: "Core AI",
     category: "Web App · Prototype",
     desc: "Milemark, a mobile-friendly running-coach prototype: explore pace, elevation and heart rate on sample runs, add your goals and recovery, and preview a seven-day plan.",
     stack: ["React 19", "TypeScript", "Vite", "Recharts", "Astryx", "Vitest"],
     link: "https://github.com/afrin-zeba/strava-running-coach",
+    img: "assets/projects/milemark.jpg",
   },
   {
     title: "LLM-based Movie Recommender",
+    group: "Skills & Web Apps",
     category: "LLM · RecSys",
     desc: "Recommends movies from a plain-language description of your mood and taste, instead of star ratings.",
     stack: ["Python", "LLMs", "Embeddings"],
     link: "https://github.com/afrin-zeba/watchbud",
+    img: "assets/projects/watchbud.jpg",
   },
   {
-    title: "Exploring Voice AI",
-    category: "Coming Soon",
-    desc: "Hands-on experiments with speech-to-text, text-to-speech and real-time voice agents.",
-    stack: ["Python", "Speech-to-Text", "Text-to-Speech"],
+    title: "HaqSaathi",
+    group: "Core AI",
+    category: "Voice AI · Hackathon Finalist",
+    desc: "A voice-first helper for government services in India, in Hindi or English. Speak or tap to see which schemes you may get, prepare a ration card application, and ask questions.",
+    stack: ["React", "TypeScript", "RAG", "Fastify", "Claude API"],
+    link: "https://github.com/saarim21/HaqSaathi",
+    img: "assets/projects/haqsaathi.jpg",
   },
   {
     title: "AI Skills & Experiments",
+    group: "Skills & Web Apps",
     category: "Claude · Tooling",
     desc: "Custom Claude Code skills for interview prep, prompt improvement, multi-agent stock analysis and making repos ready for AI coding agents.",
     stack: ["Claude Code", "Agent Skills", "Multi-Agent", "Python"],
