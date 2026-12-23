@@ -91,8 +91,6 @@ img, svg { display: block; }
 section { padding: 96px 0; }
 .page-head { padding: 96px 0 40px; }
 .page-head h1 { font-size: clamp(2rem, 3.6vw, 3rem); }
-.eyebrow { color: var(--muted); display: inline-flex; align-items: center; gap: 8px; margin-bottom: 20px; }
-.eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #8fb59a; box-shadow: 0 0 0 4px var(--sage); }
 h1 { font-family: "Libre Baskerville", Georgia, serif; font-weight: 700; letter-spacing: -0.03em; }
 h1 { font-size: clamp(2.3rem, 5vw, 4.2rem); line-height: 1.08; max-width: 16ch; }
 h2 { font-size: clamp(1.8rem, 3.5vw, 2.6rem); line-height: 1.1; letter-spacing: -0.03em; font-weight: 600; }
