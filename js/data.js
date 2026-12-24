@@ -62,7 +62,6 @@ const PROJECTS = [
     desc: "Bhookh - For when you can't decide what to eat: an LLM-powered food recommender built with Swiggy MCP.",
     stack: ["Swiggy MCP", "Claude API", "JavaScript", "Netlify Functions"],
     link: "https://github.com/afrin-zeba/swiggy-mcp-meal-picker",
-    live: "https://bhookh-hatao.netlify.app/",
     img: "assets/projects/bhookh.jpg",
     featured: true,
   },

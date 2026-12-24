@@ -362,13 +362,11 @@ h3 { font-size: 1.3rem; letter-spacing: -0.02em; font-weight: 600; line-height: 
   box-shadow: 0 0 10px 2px color-mix(in srgb, var(--glow) 70%, transparent), 0 0 28px 8px color-mix(in srgb, var(--glow) 30%, transparent);
   transition: width 0.3s var(--ease), height 0.3s var(--ease), margin 0.3s var(--ease), background 0.3s;
 }
-.cursor .ball span { font: italic 600 0.95rem var(--card-serif); color: var(--bg); opacity: 0; transition: opacity 0.2s; }
 .cursor-body { transition: opacity 0.22s ease-out; }
 /* over links/cards: trail fades, ball grows into the glowing orb */
 .cursor.is-link .cursor-body, .cursor.is-card .cursor-body { opacity: 0; }
 .cursor.is-link .ball { width: 40px; height: 40px; margin: -20px; background: color-mix(in srgb, var(--glow) 35%, transparent); }
 .cursor.is-card .ball { width: 56px; height: 56px; margin: -28px; background: color-mix(in srgb, var(--glow) 55%, transparent); }
-.cursor.is-card .ball span { opacity: 1; }
 .cursor.is-out { opacity: 0; }
 
 @media (prefers-reduced-motion: reduce) {

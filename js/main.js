@@ -203,7 +203,7 @@
       className: "cursor is-out",
       innerHTML:
         `<div class="cursor-body">${sizes.map((s, i) => `<i style="width:${s}px;height:${s}px;margin:${-s / 2}px;opacity:${alphas[i]}"></i>`).join("")}</div>` +
-        `<b class="ball"><span>flip</span></b>`,
+        `<b class="ball"></b>`,
     });
     document.body.append(cur);
     root.classList.add("has-cursor");
