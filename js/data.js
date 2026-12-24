@@ -14,7 +14,7 @@ const SITE = {
   },
 };
 
-// Projects: title, group (dropdown it sits under), category ("Coming Soon" sorts last), desc (2–3 lines), stack, link (GitHub), img (screenshot: puts it in Featured)
+// Projects: title, group (dropdown it sits under), category ("Coming Soon" sorts last), desc (2–3 lines), stack, link (GitHub), live (site URL: opens on click, else the GitHub link does), img (screenshot), featured (true: shows it in Featured, needs img and link)
 // TODO: swap each link for the project's own repo once it's public.
 const PROJECTS = [
   {
@@ -25,13 +25,14 @@ const PROJECTS = [
     stack: ["Python", "RAG", "Vector DB", "LLM APIs"],
   },
   {
-    title: "Strava MCP Running Coach",
+    title: "AI Running Coach",
     group: "Core AI",
     category: "Web App · Prototype",
-    desc: "Milemark, a mobile-friendly running-coach prototype: explore pace, elevation and heart rate on sample runs, add your goals and recovery, and preview a seven-day plan.",
+    desc: "Milemark - An LLM-powered running coach that analyses your running data to deliver personalised insights.",
     stack: ["React 19", "TypeScript", "Vite", "Recharts", "Astryx", "Vitest"],
     link: "https://github.com/afrin-zeba/strava-running-coach",
     img: "assets/projects/milemark.jpg",
+    featured: true,
   },
   {
     title: "LLM-based Movie Recommender",
@@ -40,16 +41,40 @@ const PROJECTS = [
     desc: "Recommends movies from a plain-language description of your mood and taste, instead of star ratings.",
     stack: ["Python", "LLMs", "Embeddings"],
     link: "https://github.com/afrin-zeba/watchbud",
+    live: "https://watchbud.netlify.app/",
     img: "assets/projects/watchbud.jpg",
   },
   {
     title: "HaqSaathi",
     group: "Core AI",
     category: "Voice AI · Hackathon Finalist",
-    desc: "A voice-first helper for government services in India, in Hindi or English. Speak or tap to see which schemes you may get, prepare a ration card application, and ask questions.",
+    desc: "A voice-first helper for government services in India. Speak or tap to explore schemes and get guided help.",
     stack: ["React", "TypeScript", "RAG", "Fastify", "Claude API"],
     link: "https://github.com/saarim21/HaqSaathi",
+    live: "https://haqsaathi.netlify.app/",
     img: "assets/projects/haqsaathi.jpg",
+    featured: true,
+  },
+  {
+    title: "Swiggy MCP Meal Picker",
+    group: "Core AI",
+    category: "MCP · Web App",
+    desc: "Bhookh - For when you can't decide what to eat: an LLM-powered food recommender built with Swiggy MCP.",
+    stack: ["Swiggy MCP", "Claude API", "JavaScript", "Netlify Functions"],
+    link: "https://github.com/afrin-zeba/swiggy-mcp-meal-picker",
+    live: "https://bhookh-hatao.netlify.app/",
+    img: "assets/projects/bhookh.jpg",
+    featured: true,
+  },
+  {
+    title: "31 Days of AI",
+    group: "Skills & Web Apps",
+    category: "Learning · Web App",
+    desc: "A festive advent calendar for learning AI through December 2026. Flip a date to find a topic with a short intro, a video, an article and a knowledge check.",
+    stack: ["JavaScript", "HTML", "CSS"],
+    link: "https://github.com/afrin-zeba/31_Days_Of_AI",
+    live: "https://31daysofai.netlify.app/",
+    img: "assets/projects/31-days-of-ai.jpg",
   },
   {
     title: "AI Skills & Experiments",

@@ -104,21 +104,24 @@
     grid.innerHTML = items.map((it, i) => card(it, i, src)).join("");
   });
 
-  // Projects page: screenshot cards for projects with an img, then a one-line row per project.
+  // Projects page: screenshot cards for projects marked featured, then a one-line row per project.
   const feat = document.querySelector("[data-featured]");
   if (feat) {
-    feat.innerHTML = PROJECTS.filter((p) => p.img && p.link).map((p, i) => `
-      <a class="feat reveal" style="--d:${i}" href="${esc(p.link)}" target="_blank" rel="noopener">
+    // The title link stretches over the whole card or row (CSS); the GitHub icon sits above it.
+    const main = (p) => `<a class="main-link" href="${esc(p.live || p.link)}" target="_blank" rel="noopener">${esc(p.title)}</a>`;
+    const repo = (p) => `<a class="repo" href="${esc(p.link)}" target="_blank" rel="noopener" aria-label="${esc(p.title)} on GitHub" title="View on GitHub">${icons.github}</a>`;
+    feat.innerHTML = PROJECTS.filter((p) => p.featured && p.img && p.link).map((p, i) => `
+      <article class="feat reveal" style="--d:${i}">
         <img src="${esc(p.img)}" alt="Screenshot of ${esc(p.title)}" loading="lazy" />
         <span class="mono">${esc(p.category)}</span>
-        <h3>${esc(p.title)}</h3>
+        <h3>${main(p)}</h3>
         <p>${esc(p.desc)}</p>
-        <span class="mono stack">${esc(p.stack.slice(0, 3).join(" · "))} <span aria-hidden="true">↗</span></span>
-      </a>`).join("");
+        <div class="stack"><span class="mono">${esc(p.stack.slice(0, 3).join(" · "))} <span aria-hidden="true">↗</span></span>${repo(p)}</div>
+      </article>`).join("");
     const soon = (p) => p.category === "Coming Soon";
     const row = (p, i) => {
-      const cells = `<span class="mono">${String(i + 1).padStart(2, "0")}</span><span class="name">${esc(p.title)}</span><span class="mono tags">${esc(p.category)}</span><span aria-hidden="true">${p.link ? "↗" : ""}</span>`;
-      return `<li${soon(p) ? ' class="soon"' : ""}>${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">${cells}</a>` : `<div>${cells}</div>`}</li>`;
+      const cells = `<span class="mono">${String(i + 1).padStart(2, "0")}</span><span class="name">${p.link ? main(p) : esc(p.title)}</span><span class="mono tags">${esc(p.category)}</span>${p.link ? repo(p) : "<span></span>"}<span aria-hidden="true">${p.link ? "↗" : ""}</span>`;
+      return `<li${soon(p) ? ' class="soon"' : ""}><div>${cells}</div></li>`;
     };
     document.querySelector("[data-index]").innerHTML = [...new Set(PROJECTS.map((p) => p.group))].map((g, i) => {
       const items = PROJECTS.filter((p) => p.group === g).sort((a, b) => soon(a) - soon(b));
