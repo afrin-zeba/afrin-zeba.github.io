@@ -99,7 +99,7 @@ const ARTICLES = [
     category: "Engineering",
     desc: "Why rebuilding something you've already made is one of the fastest ways to learn.",
     tags: ["Learning", "Engineering"],
-    link: "https://substack.com/@afrinz",
+    link: "https://afrinzeba.substack.com/p/the-case-for-rebuilding-your-projects",
   },
   {
     title: "ELI5, Everything AI",
