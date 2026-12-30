@@ -25,6 +25,17 @@ const PROJECTS = [
     stack: ["Python", "RAG", "Vector DB", "LLM APIs"],
   },
   {
+    title: "Ghar Ki Kahani",
+    group: "Core AI",
+    category: "Voice AI · Sarvam Hackathon",
+    desc: "One question a week for families living apart. Anyone answers by voice in their own language, and it becomes a story everyone can hear and read.",
+    stack: ["Sarvam AI", "Next.js", "Three.js", "TypeScript", "React", "Supabase"],
+    link: "https://github.com/afrin-zeba/ghar-ki-kahani",
+    live: "https://ghar-ki-kahani.netlify.app/",
+    img: "assets/projects/ghar-ki-kahani.jpg",
+    featured: true,
+  },
+  {
     title: "AI Running Coach",
     group: "Core AI",
     category: "Web App · Prototype",
@@ -32,7 +43,6 @@ const PROJECTS = [
     stack: ["React 19", "TypeScript", "Vite", "Recharts", "Astryx", "Vitest"],
     link: "https://github.com/afrin-zeba/strava-running-coach",
     img: "assets/projects/milemark.jpg",
-    featured: true,
   },
   {
     title: "LLM-based Movie Recommender",
