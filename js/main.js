@@ -119,12 +119,13 @@
         <div class="stack"><span class="mono">${esc(p.stack.slice(0, 3).join(" · "))} <span aria-hidden="true">↗</span></span>${repo(p)}</div>
       </article>`).join("");
     const soon = (p) => p.category === "Coming Soon";
+    const rank = (p) => (p.featured ? 2 : soon(p) ? 1 : 0); // featured ones are already shown above, so list them last
     const row = (p, i) => {
       const cells = `<span class="mono">${String(i + 1).padStart(2, "0")}</span><span class="name">${p.link ? main(p) : esc(p.title)}</span><span class="mono tags">${esc(p.category)}</span>${p.link ? repo(p) : "<span></span>"}<span aria-hidden="true">${p.link ? "↗" : ""}</span>`;
       return `<li${soon(p) ? ' class="soon"' : ""}><div>${cells}</div></li>`;
     };
     document.querySelector("[data-index]").innerHTML = [...new Set(PROJECTS.map((p) => p.group))].map((g, i) => {
-      const items = PROJECTS.filter((p) => p.group === g).sort((a, b) => soon(a) - soon(b));
+      const items = PROJECTS.filter((p) => p.group === g).sort((a, b) => rank(a) - rank(b));
       return `<details class="group"${i ? "" : " open"}><summary><span class="name">${esc(g)}</span><span class="mono">${items.length}</span></summary><ol class="index">${items.map(row).join("")}</ol></details>`;
     }).join("");
   }

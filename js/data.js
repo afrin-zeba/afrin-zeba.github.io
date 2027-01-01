@@ -14,7 +14,7 @@ const SITE = {
   },
 };
 
-// Projects: title, group (dropdown it sits under), category ("Coming Soon" sorts last), desc (2–3 lines), stack, link (GitHub), live (site URL: opens on click, else the GitHub link does), img (screenshot), featured (true: shows it in Featured, needs img and link)
+// Projects: title, group (dropdown it sits under), category ("Coming Soon" sorts after the rest), desc (2–3 lines), stack, link (GitHub), live (site URL: opens on click, else the GitHub link does), img (screenshot), featured (true: shows it in Featured and last in its dropdown, needs img and link)
 // TODO: swap each link for the project's own repo once it's public.
 const PROJECTS = [
   {
@@ -74,6 +74,15 @@ const PROJECTS = [
     live: "https://watchbud.netlify.app/",
     img: "assets/projects/watchbud.jpg",
     featured: true,
+  },
+  {
+    title: "Note to Self",
+    group: "Skills & Web Apps",
+    category: "Journaling · Web App",
+    desc: "Can your core personality change? Answer one question a week, the same 52 every year until 2030, then compare the four versions of you.",
+    stack: ["React", "TypeScript", "WebGL", "Web Crypto", "Netlify Functions", "Postgres"],
+    link: "https://github.com/afrin-zeba/note-to-self",
+    live: "https://notes-for-an-era.netlify.app/",
   },
   {
     title: "31 Days of AI",
